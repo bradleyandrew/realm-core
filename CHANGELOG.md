@@ -1,3 +1,28 @@
+# NEXT RELEASE
+
+### Enhancements
+* None.
+
+### Fixed
+* Fix compilation with Xcode 27 by using `SearchState::operator<` for the
+  bundled S2 geometry set comparator. ([PR #8096](https://github.com/realm/realm-core/pull/8096))
+* Add standard-library declarations required by newer compilers and silence
+  invalid string-table warnings.
+
+### Breaking changes
+* None.
+
+### Compatibility
+* Fileformat: Generates files with format v24. Reads and automatically upgrade from fileformat v10. If you want to upgrade from an earlier file format version you will have to use RealmCore v13.x.y or earlier.
+
+-----------
+
+### Internals
+* Upgrade the bundled nlohmann JSON header from 3.11.2 to 3.12.0.
+* Update the Catch2 Swift package target for Xcode 27.
+
+----------------------------------------------
+
 # 14.14.0 Release notes
 
 ### Enhancements
